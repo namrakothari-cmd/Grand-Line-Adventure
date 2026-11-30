@@ -1,0 +1,6 @@
+{
+  "name": "ONE PIECE Grand Line Compendium & Marine Tactical Archives",
+  "description": "Comprehensive anime compendium with over 100 characters, Marine tactical naval maps, Buster Call simulator, Sagas, Devil Fruits, Wanted Poster studio, and AI Lore Master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

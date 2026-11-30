@@ -1,0 +1,4420 @@
+[
+  {
+    "node": {
+      "id": 40,
+      "name": {
+        "full": "Luffy Monkey",
+        "native": "モンキー・D・ルフィ",
+        "alternative": [
+          "Mugiwara (麦わら)",
+          "Straw Hat",
+          "Mugi (麦)",
+          "Straw",
+          "Mugiwara no Luffy (麦わらのルフィ)",
+          "Straw Hat Luffy",
+          "Lucy",
+          "Luffyland",
+          "Mugiwara-ya",
+          "Ruffy",
+          "Monkey D. Rufy",
+          "Rufy",
+          "Rubber"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 61,
+      "name": {
+        "full": "Robin Nico",
+        "native": "ニコロビン",
+        "alternative": [
+          "Akuma no Ko (悪魔の子)",
+          "Demon Child",
+          "Devil Child",
+          "Miss All Sunday",
+          "Light of the Revolution",
+          "O-Robi",
+          "Robiland",
+          "Ms. Sunday"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 62,
+      "name": {
+        "full": "Zoro Roronoa",
+        "native": "ロロノア・ゾロ",
+        "alternative": [
+          "Zolo",
+          "Kaizoku Gari (海賊狩り)",
+          "Pirate Hunter",
+          "Marimo Head",
+          "Mr. Bushido",
+          "Zorojuro",
+          "Moss Head",
+          "Lorenor Zorro"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62-S7oAeA9WInjV.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 64,
+      "name": {
+        "full": "Franky",
+        "native": "フランキー",
+        "alternative": [
+          "Cyborg",
+          "Bakanky",
+          "Iron Man",
+          "Fraland",
+          "Franosuke",
+          "Frankie"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/n64-ChX6ZzHHjXqA.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 305,
+      "name": {
+        "full": "Sanji",
+        "native": "サンジ",
+        "alternative": [
+          "Black Leg",
+          "Mr. Prince",
+          "Love Cook",
+          "Ero Cook",
+          "Curly Eyebrows",
+          "O-Soba Mask",
+          "Sangoro",
+          "Mr. Nosebleed",
+          "San-gorou"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 309,
+      "name": {
+        "full": "Chopper Tony Tony",
+        "native": "トニートニー・チョッパー",
+        "alternative": [
+          "Tanuki",
+          "Chopperman",
+          "Cotton Candy Lover",
+          "Racoon Dog",
+          "Chobro",
+          "Chopa-emon  (チョッパえもん)",
+          "Chopperemon"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b309-H64NhbJ2ywIQ.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 723,
+      "name": {
+        "full": "Nami",
+        "native": "ナミ",
+        "alternative": [
+          "Dorobou Neko (泥棒猫)",
+          "Cat Burglar",
+          "O-Nami",
+          "Namizo",
+          "Namiland"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 724,
+      "name": {
+        "full": "Usopp",
+        "native": "ウソップ",
+        "alternative": [
+          "Long-Nose",
+          "Usohachi",
+          "Usoland",
+          "Sogeking",
+          "Lysop"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 725,
+      "name": {
+        "full": "Buggy",
+        "native": "バギー",
+        "alternative": [
+          "The Clown",
+          "Captain Buggy",
+          "Big Nose",
+          "Buggy the Star Clown",
+          "Buggy the Genius Jester",
+          "Baggy"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/n725-g04AaiaK5f9B.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 726,
+      "name": {
+        "full": "Vivi Nefertari",
+        "native": "ネフェルタリ・ビビ",
+        "alternative": [
+          "Miss Wednesday",
+          "Nefeltari Vivi"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b726-DqAIpscMuYYx.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 727,
+      "name": {
+        "full": "Shanks",
+        "native": "シャンクス",
+        "alternative": [
+          "Red-Haired",
+          "Akagami",
+          "Shanks den røde"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b727-wUJx7M1z5xON.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 1541,
+      "name": {
+        "full": "Enel",
+        "native": "エネル",
+        "alternative": [
+          "Eneru",
+          "God"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1541-6c8RouunoL88.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2064,
+      "name": {
+        "full": "Dracule Mihawk",
+        "native": "ジュラキュール・ミホーク",
+        "alternative": [
+          "Hawk-Eyes",
+          "Strongest Swordsman in the World"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/n2064-OpnF4nLi6bvL.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2072,
+      "name": {
+        "full": "Ace Portgas",
+        "native": "ポートガス・D・エース",
+        "alternative": [
+          "Fire Fist Ace",
+          "Portgaz D. Ace",
+          "Portgaz D. Trace"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2519,
+      "name": {
+        "full": "Kuro",
+        "native": "クロ",
+        "alternative": [
+          "Kuro of a Hundred Plans",
+          "Klahadore",
+          "Captain Kuro",
+          "Kurahadol",
+          "Kuro of a Thousand Plans"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2519-OfgRt6mP6Ae8.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2748,
+      "name": {
+        "full": "Bellamy",
+        "native": "ベラミー",
+        "alternative": [
+          "The Hyena",
+          "Deadly Bullet of Dressrosa",
+          "The Big-Time Rookie"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2748-vnCKira7yjrp.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2749,
+      "name": {
+        "full": "Crocodile",
+        "native": "クロコダイル",
+        "alternative": [
+          "Mr. 0",
+          "Crocoboy",
+          "Sir Crocodile",
+          "Desert King"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2749-e8ebEBN1SlS2.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2750,
+      "name": {
+        "full": "Tashigi",
+        "native": "たしぎ",
+        "alternative": [
+          "Sergeant Tashigi",
+          "Captain-chan"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2750-j3Rf9SC37ehT.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2751,
+      "name": {
+        "full": "Newgate Edward",
+        "native": "エドワード・二ューゲート",
+        "alternative": [
+          "Shirohige (白ひげ)",
+          "Whitebeard",
+          "Strongest Man in the World",
+          "The Man closest to One Piece",
+          "Ward Newgate"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2751-NnzW0N2vCTjX.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2752,
+      "name": {
+        "full": "Kuzan",
+        "native": "クザン",
+        "alternative": [
+          "Aokiji (青雉)",
+          "The Blue Pheasant"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2752-0ENS2a39muDz.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2753,
+      "name": {
+        "full": "Smoker",
+        "native": "スモーカー",
+        "alternative": [
+          "White Hunter",
+          "Smokey",
+          "Smo-san",
+          "Kemurin"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2753-Y2ja8Pl6PRs0.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 2754,
+      "name": {
+        "full": "Doflamingo Donquixote",
+        "native": "ドフラミンゴ・ドンキホーテ",
+        "alternative": [
+          "Joker",
+          "Doffy",
+          "Heavenly Demon"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2754-B4gGSlNYgsyh.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 3331,
+      "name": {
+        "full": "Teach Marshall",
+        "native": "マーシャル・D・ティーチ",
+        "alternative": [
+          "Kurohige (黒ひげ)",
+          "Blackbeard"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3331-7ZJDc4BNv9Yp.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 3879,
+      "name": {
+        "full": "Galdino",
+        "native": "ギャルディーノ",
+        "alternative": [
+          "Mr. 3"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3879-wxKVpYpup7ji.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4393,
+      "name": {
+        "full": "Kureha",
+        "native": "くれは",
+        "alternative": [
+          "Doctor Kureha (Dr.くれは)",
+          "Doctorine (ドクトリーヌ)",
+          "Majo (魔女)",
+          "Witch",
+          "Master of Isha (マスターオブ医者)",
+          "Master of Doctors"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4393-1ljQxAeV20kB.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4784,
+      "name": {
+        "full": "Kumadori",
+        "native": "クマドリ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4784-N2iuEYijo01x.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4875,
+      "name": {
+        "full": "Bentham",
+        "native": "ベンサム",
+        "alternative": [
+          "Mr. 2",
+          "Bon Clay (ボンクーレイ)",
+          "Bon-chan"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/n4875-Ga2TVjP70R6r.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4882,
+      "name": {
+        "full": "Ben Beckman",
+        "native": "ベン・ベックマン",
+        "alternative": [
+          "Benn Beckman"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4882-2zsLPjqUeOJ4.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4883,
+      "name": {
+        "full": "Roger Gold",
+        "native": "ゴールド・ロジャー",
+        "alternative": [
+          "Kaizoku Ou (海賊王)",
+          "King of the Pirates"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4883-0t76xH00sehO.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4884,
+      "name": {
+        "full": "Dragon",
+        "native": "ドラゴン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4884-iBn6FzQ2ESLC.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4885,
+      "name": {
+        "full": "Lucky Roux",
+        "native": "ラッキー・ルウ",
+        "alternative": [
+          "Lucky Roo"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4885-wabOwg3GFpfK.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4886,
+      "name": {
+        "full": "Jango",
+        "native": "ジャンゴ",
+        "alternative": [
+          "The Hypnotist",
+          "Jango Santohei",
+          "Django"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4886-QwqBEUBwKgIr.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4887,
+      "name": {
+        "full": "Arlong",
+        "native": "アーロン",
+        "alternative": [
+          "Arlong the Saw"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4887-hMOqSSpR5jFc.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4888,
+      "name": {
+        "full": "Nojiko",
+        "native": "ノジコ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4888-ZVkyNRqxa3it.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4889,
+      "name": {
+        "full": "Hatchan",
+        "native": "はっちゃん",
+        "alternative": [
+          "Hachi (ハチ)"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/4889.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4890,
+      "name": {
+        "full": "Bellemere",
+        "native": "ベルメール",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/4890.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4891,
+      "name": {
+        "full": "Chew",
+        "native": "チュウ",
+        "alternative": [
+          "Choo"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4891-y8cWYU2t7tcu.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4892,
+      "name": {
+        "full": "Genzo",
+        "native": "ゲンゾウ",
+        "alternative": [
+          "Gen-san"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4892-bM6VwMu2rfxC.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4893,
+      "name": {
+        "full": "Johnny",
+        "native": "ジョニー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/4893.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4894,
+      "name": {
+        "full": "Yosaku",
+        "native": "ヨサク",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/4894.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4895,
+      "name": {
+        "full": "Kuroobi",
+        "native": "クロオビ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4895-REV7XgeR7nRd.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4896,
+      "name": {
+        "full": "Mohji",
+        "native": "モージ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/4896.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4897,
+      "name": {
+        "full": "Cabaji",
+        "native": "カバジ",
+        "alternative": [
+          "Kyokugei no Cabaji (曲芸のカバジ)",
+          "Cabaji the Acrobat"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4897-3dFXuF1vcLJQ.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4898,
+      "name": {
+        "full": "Richie",
+        "native": "リッチー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/4898.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 4899,
+      "name": {
+        "full": "Alvida",
+        "native": "アルビダ",
+        "alternative": [
+          "Iron Mace"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4899-bFPCVRWyqMtO.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5412,
+      "name": {
+        "full": "Apis",
+        "native": "アピス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/5412.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5413,
+      "name": {
+        "full": "Laboon",
+        "native": "ラブーン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5413-4j9gPyHIiYim.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5414,
+      "name": {
+        "full": "Mr. 9",
+        "native": null,
+        "alternative": [
+          "ミスター・ナイン"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5414-IfHwRSA9UURj.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5415,
+      "name": {
+        "full": "Igaram",
+        "native": "イガラム",
+        "alternative": [
+          "Mr. 8",
+          "Igarappoi"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5415-pIQGogXQgOLf.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5416,
+      "name": {
+        "full": "Miss Monday",
+        "native": "ミス・マンデー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5416-XTIxwcMXy0Nj.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5417,
+      "name": {
+        "full": "Mikita",
+        "native": "ミキータ",
+        "alternative": [
+          "Miss Valentine (ミス・バレンタイン)",
+          "Courier",
+          "Hakobiya Mikita (運び屋ミキータ)"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5417-Zv0W82y0lrae.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5418,
+      "name": {
+        "full": "Gem",
+        "native": "ジェム",
+        "alternative": [
+          "ミスター・ファイブ",
+          "国境のジェム",
+          "Mr. 5",
+          "Gem of the Border"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5418-5HdgBfpTAWRm.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5419,
+      "name": {
+        "full": "Marianne",
+        "native": "マリアンヌ",
+        "alternative": [
+          "ミス・ゴールデンウィーク",
+          "自由の旗手マリアンヌ",
+          "Miss Goldenweek",
+          "Flag-Bearer of Freedom",
+          "Miss April Fools Day"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5419-08ykKbUsGNCf.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5420,
+      "name": {
+        "full": "Dorry",
+        "native": "ドリー",
+        "alternative": [
+          "Ao Oni (青鬼)",
+          "Blue Ogre"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/5420.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5421,
+      "name": {
+        "full": "Brogy",
+        "native": "ブロギー",
+        "alternative": [
+          "赤鬼",
+          "Red Ogre"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/5421.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5422,
+      "name": {
+        "full": "Wapol",
+        "native": "ワポル",
+        "alternative": [
+          "Tin-Plate"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5422-QfzPleyyng7n.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5423,
+      "name": {
+        "full": "Dalton",
+        "native": "ドルトン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5423-n38TDrDIqKs6.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5627,
+      "name": {
+        "full": "Brook",
+        "native": "ブルック",
+        "alternative": [
+          "Dead Bones",
+          "Soul King",
+          "Satan-sama",
+          "Boneland",
+          "Honekichi",
+          "Bonekichi",
+          "The Starving Skeleton",
+          "Humming Brook"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5627-av8oD3zhKvDl.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5677,
+      "name": {
+        "full": "Lucci Rob",
+        "native": "ロブ･ルッチ",
+        "alternative": [
+          "Pigeon Guy"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5677-ZrZunVe7Kq5P.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5750,
+      "name": {
+        "full": "Iceburg",
+        "native": "アイスバーグ",
+        "alternative": [
+          "Iceberg",
+          "Ice for brains"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5750-Li0UhhHyfGtL.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 5910,
+      "name": {
+        "full": "Kalifa",
+        "native": "カリファ",
+        "alternative": [
+          "Califa"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5910-Ec5mCnChAdBT.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 6183,
+      "name": {
+        "full": "Kaku",
+        "native": "カク",
+        "alternative": [
+          "Yamakaze (山風)",
+          "The Mountain Wind"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6183-gmHoUzp8Eh8E.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 6496,
+      "name": {
+        "full": "Chimney",
+        "native": "チムニー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6496-WBa6DFzRcZSe.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 6551,
+      "name": {
+        "full": "Spandam",
+        "native": "スパンダム",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6551-szpvKXmtWqGX.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 6865,
+      "name": {
+        "full": "Pandaman",
+        "native": "パンダマン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6865-TEBUW6wv13NH.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 7400,
+      "name": {
+        "full": "Don Achino",
+        "native": "ドン・アッチーノ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/7400.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 7453,
+      "name": {
+        "full": "Kuma Bartholomew",
+        "native": "バーソロミュー・くま",
+        "alternative": [
+          "PX-0",
+          "Tyrant"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7453-c3MArieFBs9w.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 7454,
+      "name": {
+        "full": "Moria Gecko",
+        "native": "ゲッコー・モリア",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7454-WN77wNFvGtp8.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 7455,
+      "name": {
+        "full": "Doctor Hogback",
+        "native": "ドクトル・ホグバック",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/7455.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 7467,
+      "name": {
+        "full": "Perona",
+        "native": "ぺローナ",
+        "alternative": [
+          "Ghost Princess"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7467-0xxnaxQGfhkY.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 7644,
+      "name": {
+        "full": "Wiper",
+        "native": "ワイパー",
+        "alternative": [
+          "Wyper",
+          "The Berserker"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7644-4sCeX6T4WtTO.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 8064,
+      "name": {
+        "full": "Garp",
+        "native": "ガープ",
+        "alternative": [
+          "The Fist",
+          "Hero of the Marines",
+          "Garp the Fist"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8064-dPltKaZ8RAsj.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 8503,
+      "name": {
+        "full": "Paulie",
+        "native": "パウリ",
+        "alternative": [
+          "Pauly"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8503-UxUPQK83zl5L.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9098,
+      "name": {
+        "full": "Pell",
+        "native": "ペル",
+        "alternative": [
+          "Peregrine Falcon",
+          "Peru"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9098-gsUJ1Zx5tYnA.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9320,
+      "name": {
+        "full": "Krieg Don",
+        "native": "首領・クリーク",
+        "alternative": [
+          "Don Admiral Krieg"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9320-lHsw9jNk5889.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9321,
+      "name": {
+        "full": "Gin",
+        "native": "ギン",
+        "alternative": [
+          "Ghin",
+          "Gin the Man-Demon",
+          "Cold Hearted Demon"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/9321.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9322,
+      "name": {
+        "full": "Carne",
+        "native": "カルネ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/9322.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9323,
+      "name": {
+        "full": "Marco",
+        "native": "マルコ",
+        "alternative": [
+          "Fushichou Marco (不死鳥マルコ)",
+          "Phoenix Marco"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9323-tGArly93xBZv.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9324,
+      "name": {
+        "full": "Burgess Jesus",
+        "native": "ジェス",
+        "alternative": [
+          "The Champion",
+          "Mr. Store"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9324-ZmlGx1pxRtYP.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9325,
+      "name": {
+        "full": "Augur Van",
+        "native": "ヴァン･オーガー",
+        "alternative": [
+          "The Supersonic"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9325-Ev3MbRVNYXIt.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9326,
+      "name": {
+        "full": "Q Doc",
+        "native": "ドクQ",
+        "alternative": [
+          "Shinigami",
+          "Death God",
+          "Grim Reaper"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9326-TG3CYbA4Q33y.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9327,
+      "name": {
+        "full": "Lafitte",
+        "native": "ラフィット",
+        "alternative": [
+          "Demon Sheriff"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9327-LSoZrnwtFNDE.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9333,
+      "name": {
+        "full": "Morgan",
+        "native": "モーガン",
+        "alternative": [
+          "Axe-Hand",
+          "Captain"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9333-hMdvqj4LuuLn.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9344,
+      "name": {
+        "full": "Cobra Nefertari",
+        "native": "ネフェルタリ・コブラ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9344-20tLwZwAXTX0.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9561,
+      "name": {
+        "full": "Oars",
+        "native": "オーズ",
+        "alternative": [
+          "Oz",
+          "Special Zombie"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9561-twRfrPFISYhB.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9562,
+      "name": {
+        "full": "Yasopp",
+        "native": "ヤソップ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9562-spNkmlnOZf7C.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9655,
+      "name": {
+        "full": "Absalom",
+        "native": "アブサロム",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/9655.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9656,
+      "name": {
+        "full": "Cindry Victoria",
+        "native": "ビクトリア・シンドリー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/9656.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 9880,
+      "name": {
+        "full": "Kaya",
+        "native": "カヤ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/9880.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 10101,
+      "name": {
+        "full": "Keimi",
+        "native": "ケイミー",
+        "alternative": [
+          "Camie"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10101-jLtRLVyRj4Ix.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 10147,
+      "name": {
+        "full": "Gaimon",
+        "native": "ガイモン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10147-tW0OsGd9jIW4.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 10444,
+      "name": {
+        "full": "Zeff",
+        "native": "ゼフ",
+        "alternative": [
+          "Captain Zeff",
+          "Red Leg"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/10444.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 10668,
+      "name": {
+        "full": "Conis",
+        "native": "コニス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10668-JCNeCZ2ap8UR.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 10804,
+      "name": {
+        "full": "Pagaya",
+        "native": "パガヤ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10804-LwE7idTlz6N3.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 10830,
+      "name": {
+        "full": "Purinpurin",
+        "native": "プリンプリン准将",
+        "alternative": [
+          "准将",
+          "Commodore",
+          "Pudding Pudding"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/10830.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 10910,
+      "name": {
+        "full": "Porche",
+        "native": "ポルチェ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10910-n5K3FIB8rLvD.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 11394,
+      "name": {
+        "full": "Blueno",
+        "native": "ブルーノ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b11394-hQsNGXPOw0m0.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 11396,
+      "name": {
+        "full": "Fukurou",
+        "native": "フクロウ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b11396-izqx8me6Q3DZ.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 11398,
+      "name": {
+        "full": "Nero",
+        "native": "ネロ",
+        "alternative": [
+          "Sea Weasel"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b11398-nktM5kEZWDdO.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 11400,
+      "name": {
+        "full": "Jyabura",
+        "native": "ジャブラ",
+        "alternative": [
+          "Jabra"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b11400-Ra81iEpbLveF.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 12232,
+      "name": {
+        "full": "Rockstar",
+        "native": "ロックスター",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/12232.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 12361,
+      "name": {
+        "full": "Koby",
+        "native": "コビー",
+        "alternative": [
+          "Coby"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b12361-H0SmgKxZ9T61.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 12362,
+      "name": {
+        "full": "Helmeppo",
+        "native": "ヘルメッポ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/12362.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 13018,
+      "name": {
+        "full": "Sengoku",
+        "native": "センゴク",
+        "alternative": [
+          "Fleet Admiral",
+          "Gensui",
+          "the Buddha",
+          "The Resourceful General"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13018-kJjHsIg6Zw7Q.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 13109,
+      "name": {
+        "full": "Babe",
+        "native": null,
+        "alternative": [
+          "Mr. 4",
+          "Catcher-Killing"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/13109.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 13767,
+      "name": {
+        "full": "Law Trafalgar",
+        "native": "トラファルガー・ロー",
+        "alternative": [
+          "Shi no Gekai (死の外科医)",
+          "Surgeon of Death",
+          "Dark Doctor",
+          "Trafal-Guy",
+          "Traffy",
+          "Torao"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13767-U604OJN9dxCn.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 14989,
+      "name": {
+        "full": "Kid Eustass",
+        "native": "ユースタス・キッド",
+        "alternative": [
+          "Captain"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b14989-uykLqnBTdAc2.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 16342,
+      "name": {
+        "full": "Hancock Boa",
+        "native": "ボア・ハンコック",
+        "alternative": [
+          "Hebihime (蛇姫)",
+          "Snake Princess",
+          "Kaizoku Jotei (海賊女帝)",
+          "Pirate Empress",
+          "Hammock"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b16342-kVOF6V5Q94go.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 17142,
+      "name": {
+        "full": "Rayleigh Silvers",
+        "native": "シルバーズ・レイリー",
+        "alternative": [
+          "Dark King"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17142-OXOpztWZIE2A.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 17178,
+      "name": {
+        "full": "Ryuuma Shimotsuki",
+        "native": "霜月リューマ",
+        "alternative": [
+          "Legendary Samurai",
+          "Sword God",
+          "Ryuuma the King",
+          "Ryuma"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17178-SczXHzLzZqzn.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 17190,
+      "name": {
+        "full": "Calgara",
+        "native": "カルガラ",
+        "alternative": [
+          "Karugara",
+          "Kalgara",
+          "Shandora's Demon"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/n17190-BCsc92WDAZPs.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 17191,
+      "name": {
+        "full": "Norland Montblanc",
+        "native": "モンブラン・ノーランド",
+        "alternative": [
+          "Liar",
+          "Mont Blanc Noland",
+          "Liar Noland"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/n17191-CxjdmuAITdiU.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 17492,
+      "name": {
+        "full": "Bepo",
+        "native": "ベポ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17492-PCFNvded635o.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 17561,
+      "name": {
+        "full": "Gedatsu",
+        "native": "ゲダツ",
+        "alternative": [
+          "Gedatz",
+          "Sky Boss Gedatsu"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17561-aGldMpVI60Uh.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 17763,
+      "name": {
+        "full": "Yorki",
+        "native": "ヨーキ",
+        "alternative": [
+          "Calico"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17763-EokkfpNw5ZG8.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 18437,
+      "name": {
+        "full": "Spandine",
+        "native": "スパンダイン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b18437-8HWmSV6WxNOg.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 18783,
+      "name": {
+        "full": "Mohmoo",
+        "native": "モーム",
+        "alternative": [
+          "Momu",
+          "Sea Cow",
+          "Momoo"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b18783-aDvOKx7yBGbu.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 18784,
+      "name": {
+        "full": "Kung Fu Dugong",
+        "native": "クンフージュゴン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/18784.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 18827,
+      "name": {
+        "full": "Killer",
+        "native": "キラー",
+        "alternative": [
+          "Massacre Soldier"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b18827-uvYXjeffe0gW.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 18938,
+      "name": {
+        "full": "Jinbe",
+        "native": "ジンベエ",
+        "alternative": [
+          "Kaikyou no Jinbe",
+          "Knight of the Sea",
+          "First Son of the Sea",
+          "Jimbei",
+          "Jinbei",
+          "Jinbee",
+          "Boss Jinbe"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b18938-yZANEfjsVhW4.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 19168,
+      "name": {
+        "full": "Duval",
+        "native": "デュバル ",
+        "alternative": [
+          "Iron Mask",
+          "Handsome"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19168-ANaaigEPt3FW.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 19271,
+      "name": {
+        "full": "Hiluluk",
+        "native": "ヒルルク",
+        "alternative": [
+          "Hiruluk",
+          "Hiruruk",
+          "Hiluruk",
+          "Quack Doc",
+          "Doctor Hiluluk",
+          "Hiriluk"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19271-AqWZCtTJieBx.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 19311,
+      "name": {
+        "full": "Pappag",
+        "native": "パッパグ",
+        "alternative": [
+          "Pappug"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19311-kCSCnSAMkxHO.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 19375,
+      "name": {
+        "full": "Macro",
+        "native": "マクロ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19375-olVdZeY9eUU6.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 19376,
+      "name": {
+        "full": "Tansui",
+        "native": "タンスイ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19376-kG68RZCgUm1a.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 19379,
+      "name": {
+        "full": "Gyaro",
+        "native": "ギャロ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19379-b36PxIenz3sL.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20091,
+      "name": {
+        "full": "Hina",
+        "native": "ヒナ",
+        "alternative": [
+          "Captain Hina",
+          "Hina the Black Cage"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20091-tOTt36l8zDCw.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20093,
+      "name": {
+        "full": "Miss Father's Day",
+        "native": "ミス・ファーザーズデー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/20093.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20098,
+      "name": {
+        "full": "Miss Merry Christmas",
+        "native": "ミス・メリークリスマス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20098-r4uk4YsAKR2t.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20175,
+      "name": {
+        "full": "Roswald Sei",
+        "native": "ロズワード聖",
+        "alternative": [
+          "Saint Roswald"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/20175.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20176,
+      "name": {
+        "full": "Shalulia Guu",
+        "native": "シャルリア宮",
+        "alternative": [
+          "Saint Shalulia"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/20176.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20177,
+      "name": {
+        "full": "Devil Dias",
+        "native": "デビル・ディアス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20177-P03J50q9MM9X.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20178,
+      "name": {
+        "full": "Shakuyaku",
+        "native": "シャクヤク",
+        "alternative": [
+          "Shakky"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20178-W192714k10S8.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20288,
+      "name": {
+        "full": "Apoo Scratchmen",
+        "native": "スクラッチメン・アプー",
+        "alternative": [
+          "Roar of the Sea"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20288-7ccM0oyUvyLu.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20289,
+      "name": {
+        "full": "Drake X.",
+        "native": "Ｘ (ディエス)・ドレーク",
+        "alternative": [
+          "Diez Drake",
+          "Red Flag",
+          "X. Drake",
+          "X Drake",
+          "Dory"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20289-2bumPKcGsWhU.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20292,
+      "name": {
+        "full": "Bege Capone",
+        "native": "カポネ・ベッジ",
+        "alternative": [
+          "Gang"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20292-6aIlR9qqSj1f.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20293,
+      "name": {
+        "full": "Basil Hawkins",
+        "native": "バジル・ホーキンス",
+        "alternative": [
+          "The Magician"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20293-37ifsaMz7Kgx.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20294,
+      "name": {
+        "full": "Urouge",
+        "native": "ウルージ",
+        "alternative": [
+          "Mad Monk"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20294-6jBqrVoAQSaz.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20295,
+      "name": {
+        "full": "Jewelry Bonney",
+        "native": "ジュエリー・ボニー",
+        "alternative": [
+          "The Glutton",
+          "Big Eater"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20295-LqpG4Y3HkKxu.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20307,
+      "name": {
+        "full": "Peterman",
+        "native": "ピーターマン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/20307.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20308,
+      "name": {
+        "full": "Saint Charloss",
+        "native": "チャルロス聖 ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/20308.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20330,
+      "name": {
+        "full": "Saul Jaguar",
+        "native": "ハグワール･D･サウロ",
+        "alternative": [
+          "Vice-Admiral"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20330-T9ZMmA9LBlDc.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20814,
+      "name": {
+        "full": "Disco",
+        "native": "ディスコ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20814-sZzg44F6pQmJ.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20946,
+      "name": {
+        "full": "Sandersonia Boa",
+        "native": "ボア・サンダーソニア",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20946-elHgWM7yJzed.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 20947,
+      "name": {
+        "full": "Marigold Boa",
+        "native": "ボア・マリーゴールド",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20947-GJhZTN6fOBQP.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21093,
+      "name": {
+        "full": "Borsalino",
+        "native": "ボルサリーノ",
+        "alternative": [
+          "Kizaru (黄猿)",
+          "The Yellow Monkey"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21093-Pc4kOjUn3ZkZ.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21095,
+      "name": {
+        "full": "Pascia",
+        "native": "パシア",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21095.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21096,
+      "name": {
+        "full": "Byron",
+        "native": "バイロン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21096-dF4DGNH704ib.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21097,
+      "name": {
+        "full": "Lacueva",
+        "native": "ラキューバ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21097.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21098,
+      "name": {
+        "full": "Jean Bart",
+        "native": "ジャン・バール",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21098-0sB3TMJiEauw.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21210,
+      "name": {
+        "full": "Makino",
+        "native": "マキノ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21210-0mHLtmBhBVPX.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21212,
+      "name": {
+        "full": "Woop Slap",
+        "native": "ウープ・スラップ",
+        "alternative": [
+          "Sonchou",
+          "Hoop Slap"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21212-m5wB9Td50be3.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21213,
+      "name": {
+        "full": "Higuma",
+        "native": "ヒグマ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21213.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21218,
+      "name": {
+        "full": "Patty",
+        "native": "パティ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21218.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21219,
+      "name": {
+        "full": "Koshirou",
+        "native": "コウシロウ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21219.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21220,
+      "name": {
+        "full": "Chaka",
+        "native": "チャカ",
+        "alternative": [
+          "The Jackal"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21220-iqzvJufyR8x8.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21221,
+      "name": {
+        "full": "Tamanegi",
+        "native": "たまねぎ",
+        "alternative": [
+          "Onion"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21221.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21222,
+      "name": {
+        "full": "Piiman",
+        "native": "ピーマン",
+        "alternative": [
+          "Pepper"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21222.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21223,
+      "name": {
+        "full": "Ninjin",
+        "native": "にんじん",
+        "alternative": [
+          "Carrot"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21223.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21263,
+      "name": {
+        "full": "Poro",
+        "native": "ポロ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21263.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21264,
+      "name": {
+        "full": "Boodle",
+        "native": "ブードル",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21264.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21265,
+      "name": {
+        "full": "Hocker",
+        "native": "ホッカー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21265.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21266,
+      "name": {
+        "full": "Kuina",
+        "native": "くいな",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21266-zGRDCl19NYmQ.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21267,
+      "name": {
+        "full": "Rika",
+        "native": "リカ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21267.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21268,
+      "name": {
+        "full": "Ririka",
+        "native": "リリカ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21268.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21269,
+      "name": {
+        "full": "Merry",
+        "native": "メリー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21269.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21310,
+      "name": {
+        "full": "Banchina",
+        "native": "バンキーナ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21310-SLD4MYnLNvmf.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21311,
+      "name": {
+        "full": "Moodie",
+        "native": null,
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21311.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21312,
+      "name": {
+        "full": "Nako",
+        "native": "ナコー",
+        "alternative": [
+          "Doctor"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21312.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21314,
+      "name": {
+        "full": "Chabo",
+        "native": "チヤボ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21314.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21315,
+      "name": {
+        "full": "Yu",
+        "native": "ユウ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21315.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21316,
+      "name": {
+        "full": "Sapi",
+        "native": "サピー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21316.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21318,
+      "name": {
+        "full": "Matsu Ippon",
+        "native": "いっぽんマツ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21318.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21366,
+      "name": {
+        "full": "Crocus",
+        "native": "クロッカス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21366.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21367,
+      "name": {
+        "full": "Heppoko",
+        "native": "ヘッポコ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21367.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21368,
+      "name": {
+        "full": "Poppoko",
+        "native": "ポッポコ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21368.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21369,
+      "name": {
+        "full": "Peppoko",
+        "native": "ペッポコ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21369.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21370,
+      "name": {
+        "full": "Sham Meowban",
+        "native": "シャム",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21370.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21371,
+      "name": {
+        "full": "Buchi",
+        "native": "ブチ",
+        "alternative": [
+          "Butchie"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21371.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21372,
+      "name": {
+        "full": "Nugire Yainu",
+        "native": "ヌギレ・ヤイヌ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21372.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21373,
+      "name": {
+        "full": "Pearl",
+        "native": "パール",
+        "alternative": [
+          "Iron Wall"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21373.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21374,
+      "name": {
+        "full": "Ideaman",
+        "native": "アイデアマン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21374.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21375,
+      "name": {
+        "full": "Sarquiss",
+        "native": "サーキース",
+        "alternative": [
+          "Big Knife"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21375.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21376,
+      "name": {
+        "full": "Lily",
+        "native": "リリー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21376.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21377,
+      "name": {
+        "full": "Ross",
+        "native": "ロス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21377.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21378,
+      "name": {
+        "full": "Eddy",
+        "native": "エディ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21378.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21379,
+      "name": {
+        "full": "Hewitt",
+        "native": "ヒューイット",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21379.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21380,
+      "name": {
+        "full": "Rivers",
+        "native": "リヴァーズ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21380.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21381,
+      "name": {
+        "full": "Mani",
+        "native": "マニ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21381.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21382,
+      "name": {
+        "full": "Myure",
+        "native": "ミュレ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21382.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21399,
+      "name": {
+        "full": "Sadi-chan",
+        "native": "サディちゃん ",
+        "alternative": [
+          "Sadi",
+          "Sadie"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21399-WZghfFs5GQfR.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21443,
+      "name": {
+        "full": "Marguerite",
+        "native": "マーガレット",
+        "alternative": [
+          "Margaret"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21443-g3Ocugrn5LHI.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21526,
+      "name": {
+        "full": "Nezumi",
+        "native": "ネズミ",
+        "alternative": [
+          "Nezumi Taisa (ネズミ大佐)",
+          "Captain Nezumi"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21526.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21527,
+      "name": {
+        "full": "Chess",
+        "native": "チェス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21527.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21528,
+      "name": {
+        "full": "Kaneshiro",
+        "native": "カネシロ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21528.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21529,
+      "name": {
+        "full": "Kuromarimo",
+        "native": "クロマーリモ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21529.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21530,
+      "name": {
+        "full": "Take",
+        "native": "タケ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21530.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21531,
+      "name": {
+        "full": "Pisaro",
+        "native": "ピサロ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21531.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21532,
+      "name": {
+        "full": "Shioyaki",
+        "native": "シオヤキ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21532.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21535,
+      "name": {
+        "full": "Cricket Montblanc",
+        "native": "モンブラン・クリケット",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21535-HFeBNyBIAvnX.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21536,
+      "name": {
+        "full": "Masira",
+        "native": "マシラ",
+        "alternative": [
+          "Salvage King"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21536.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21537,
+      "name": {
+        "full": "Shoujou",
+        "native": "ショウジョウ",
+        "alternative": [
+          "Sonar King"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21537.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21538,
+      "name": {
+        "full": "Ran",
+        "native": "ラン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21538-LtKk1r8QiBMB.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21539,
+      "name": {
+        "full": "Daisy",
+        "native": "デージー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21539-kxQn1rKbcdUa.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21540,
+      "name": {
+        "full": "Sweet Pea",
+        "native": "スイトピー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21540-WpdEYB6NddiO.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21541,
+      "name": {
+        "full": "Aphelandra",
+        "native": "アフェランドラ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21541-Dkm9rWSYxyJE.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21542,
+      "name": {
+        "full": "Kikyou",
+        "native": "キキョウ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21542-TBEv8Srq1gGw.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21543,
+      "name": {
+        "full": "Belladonna",
+        "native": "ベラドンナ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21543-GSNQEaeT59yd.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21544,
+      "name": {
+        "full": "Enishida",
+        "native": "エニシダ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21544-SUgpMDh6isaf.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21553,
+      "name": {
+        "full": "Bones Daz",
+        "native": "ダズ・ボーネス",
+        "alternative": [
+          "Mr. 1",
+          "The Killer"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21553-PF78AphTEzgF.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21554,
+      "name": {
+        "full": "Mr. 7",
+        "native": "ミズター・セブン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21554.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21555,
+      "name": {
+        "full": "Mr. 11",
+        "native": "ミズター・エレヴェン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21555.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21556,
+      "name": {
+        "full": "Zara",
+        "native": "ザラ",
+        "alternative": [
+          "ミス・ダブルフィンガー",
+          "Miss Doublefinger",
+          "Paula (ポーラ)",
+          "Pola",
+          "Poison Spider",
+          "Zala"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21556-8pOlYNkThV0u.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21557,
+      "name": {
+        "full": "Roshio",
+        "native": "ロシオ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21557.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21558,
+      "name": {
+        "full": "Tsuru",
+        "native": "つる中将",
+        "alternative": [
+          "Great Tactician",
+          "Vice-Admiral"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21558-a3lqxQw5bvxS.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21559,
+      "name": {
+        "full": "Jozu",
+        "native": "ジョズ",
+        "alternative": [
+          "Diamond Jozu (ダイヤモンド・ジョズ)"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21559.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21560,
+      "name": {
+        "full": "Thatch",
+        "native": "サッチ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21560-vyBhDdhDztni.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21613,
+      "name": {
+        "full": "Olvia Nico",
+        "native": "ニコ･オルビア",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21613-zwEf3EDqUURo.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21688,
+      "name": {
+        "full": "Zenny",
+        "native": "ゼニィ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21688-VwCqeS8tktR3.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21804,
+      "name": {
+        "full": "Sentoumaru",
+        "native": "戦桃丸",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21804-PuAaHIEB8Em5.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21805,
+      "name": {
+        "full": "Gonbe",
+        "native": "ゴンベ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21805-k4M5hr5TKFfa.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21806,
+      "name": {
+        "full": "Kokoro",
+        "native": "ココロ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21806-qWLg2ZtzJd2k.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21807,
+      "name": {
+        "full": "Lulu Peeply",
+        "native": "ピープリー･ルル",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/21807.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21808,
+      "name": {
+        "full": "Corgi",
+        "native": "コーギー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21808-eIiDGjzMrjwS.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21809,
+      "name": {
+        "full": "Tiger Fisher",
+        "native": "フィッシャー・タイガー",
+        "alternative": [
+          "The Adventurer",
+          "Hero of Slaves"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21809-NcG6Wa7P6t3k.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21810,
+      "name": {
+        "full": "Mikazuki",
+        "native": "ミカズキ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21810-oPE3fsOG6g0c.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 21812,
+      "name": {
+        "full": "Buubuu",
+        "native": "プップー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b21812-uS7O12kF0CTI.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22409,
+      "name": {
+        "full": "Kapoty",
+        "native": "カポーティ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22409.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22411,
+      "name": {
+        "full": "Pickles",
+        "native": "ピクルス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22411.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22412,
+      "name": {
+        "full": "Foxy",
+        "native": "銀ギツネのフォクシー",
+        "alternative": [
+          "the Silver Fox",
+          "Oyabin"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22412.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22413,
+      "name": {
+        "full": "Hamburg",
+        "native": "ハンバーグ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22413.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22414,
+      "name": {
+        "full": "Gina",
+        "native": "ジーナ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22414-k1cO9j5uucpF.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22415,
+      "name": {
+        "full": "Itomimizu",
+        "native": "イトミミズ",
+        "alternative": [
+          "Tubifex"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22415-33WRIuCjO3nI.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22442,
+      "name": {
+        "full": "Kiba",
+        "native": "キバ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22442-HEVq3kLqaRcN.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22443,
+      "name": {
+        "full": "Oimo",
+        "native": "オイモ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22443.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22444,
+      "name": {
+        "full": "Kashii",
+        "native": "カーシー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22444-NRhdci0mo218.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22588,
+      "name": {
+        "full": "Hannyabal",
+        "native": "ハンニャバル ",
+        "alternative": [
+          "Vice Warden"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22588.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22618,
+      "name": {
+        "full": "Magellan",
+        "native": "マゼラン",
+        "alternative": [
+          "Chief Warden"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22618-ki6mxLc2f9Tm.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22619,
+      "name": {
+        "full": "Saldeath",
+        "native": "サルデス",
+        "alternative": [
+          "Chief Guard"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22619.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22620,
+      "name": {
+        "full": "Shiryuu",
+        "native": "シリュウ",
+        "alternative": [
+          "of the Rain",
+          "Chief Jailer",
+          "雨のシリュウ"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22620-90G4LJUY2u5V.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22621,
+      "name": {
+        "full": "Domino",
+        "native": "ドミノ",
+        "alternative": [
+          "Vice Head Jailer"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22621.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22622,
+      "name": {
+        "full": "Minotaurus",
+        "native": "ミノタウロス",
+        "alternative": [
+          "Demon Guard"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22622.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22625,
+      "name": {
+        "full": "Minorhinoceros",
+        "native": "ミノリノケロス",
+        "alternative": [
+          "Demon Guard"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22625-QBikQxTxUsL7.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22626,
+      "name": {
+        "full": "Minokoala",
+        "native": "ミノコアラ",
+        "alternative": [
+          "Demon Guard"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22626-FyEqhZCzgV8o.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22627,
+      "name": {
+        "full": "Minozebra",
+        "native": "ミノゼブラ",
+        "alternative": [
+          "Demon Guard"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22627-UdLcGLbh7jcz.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22646,
+      "name": {
+        "full": "Ivankov Emporio",
+        "native": "エンポリオ・イワンコフ",
+        "alternative": [
+          "Miracle Person",
+          "Okama Queen",
+          "Iva"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22646.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22647,
+      "name": {
+        "full": "Inazuma",
+        "native": "イナズマ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22647-vHBOVTdM6Lbl.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22676,
+      "name": {
+        "full": "Tom",
+        "native": "トム",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22676.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22677,
+      "name": {
+        "full": "Tilestone",
+        "native": "タイルストン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22677.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22685,
+      "name": {
+        "full": "Mozu",
+        "native": "モズ",
+        "alternative": [
+          "Square Sister (スクエアシスターズ)"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22685.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22686,
+      "name": {
+        "full": "Kiwi",
+        "native": "キウイ",
+        "alternative": [
+          "Square Sister (スクエアシスターズ)"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22686.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22687,
+      "name": {
+        "full": "Sakazuki",
+        "native": "サカズキ",
+        "alternative": [
+          "Akainu",
+          "Admiral",
+          "The Red Dog"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22687-tCQVpj6wZhRk.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22690,
+      "name": {
+        "full": "Nerine",
+        "native": "ネリネ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22690-YL3dHaVeZPIN.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22691,
+      "name": {
+        "full": "Cosmos",
+        "native": "コスモス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22691.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22692,
+      "name": {
+        "full": "Rindou",
+        "native": "リンドウ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22692.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22693,
+      "name": {
+        "full": "Bluefan",
+        "native": "ブルーファン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22693.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22694,
+      "name": {
+        "full": "Gloriosa",
+        "native": "グロリオーサ",
+        "alternative": [
+          "Elder Nyon"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22694.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22797,
+      "name": {
+        "full": "Braham",
+        "native": "ブラハム",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22797.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22798,
+      "name": {
+        "full": "Gan Fall",
+        "native": "ガン・フォール",
+        "alternative": [
+          "Sky Knight",
+          "Ganfall",
+          "Ganfor",
+          "Gunfall",
+          "Gan Fooru",
+          "Sora no Kishi (空の騎士)",
+          "Knight of the Sky",
+          "Sky Lord"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22798-2DOxtVP5YtfT.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22799,
+      "name": {
+        "full": "Kamakiri",
+        "native": "カマキリ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22799.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22800,
+      "name": {
+        "full": "Ohm",
+        "native": "オーム",
+        "alternative": [
+          "Skybreeder"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22800-57BMjsil9KpL.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22801,
+      "name": {
+        "full": "Satori",
+        "native": "サトリ",
+        "alternative": [
+          "森のサトリ",
+          "of the Forest"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/22801.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22802,
+      "name": {
+        "full": "Shura",
+        "native": "シュラ",
+        "alternative": [
+          "Skyrider Shura (スカイライダー・シュラ)"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22802-2xhGBukcFxHv.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 22803,
+      "name": {
+        "full": "Yama",
+        "native": "ヤマ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b22803-NO0AsYJR97PQ.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23021,
+      "name": {
+        "full": "Aisa",
+        "native": "アイサ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23021.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23022,
+      "name": {
+        "full": "Amazon",
+        "native": "アマゾン",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23022.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23023,
+      "name": {
+        "full": "Genbou",
+        "native": "ゲンボウ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23023.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23024,
+      "name": {
+        "full": "Laki",
+        "native": "ラキ",
+        "alternative": [
+          "Raki"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23024.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23025,
+      "name": {
+        "full": "McKinley",
+        "native": "マッキンリー",
+        "alternative": [
+          "Captain"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23025.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23026,
+      "name": {
+        "full": "Musse",
+        "native": "ムース",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23026.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23027,
+      "name": {
+        "full": "Seto",
+        "native": "セト",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23027-1JtU5xW39EqK.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23200,
+      "name": {
+        "full": "Spector",
+        "native": "スペクトルさん",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23200.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23201,
+      "name": {
+        "full": "Terry",
+        "native": "テリー",
+        "alternative": [
+          "Terii"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23201.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23202,
+      "name": {
+        "full": "Tonjit",
+        "native": "トンジット",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23202.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23203,
+      "name": {
+        "full": "Okome",
+        "native": "オコメ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23203.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23211,
+      "name": {
+        "full": "Tamachibi",
+        "native": "タマチビ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23211.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23212,
+      "name": {
+        "full": "Stool",
+        "native": "ストウール",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23212.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23213,
+      "name": {
+        "full": "Marie Negikuma",
+        "native": "ネギ熊まりあ",
+        "alternative": [
+          "Maria Negikuma"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23213.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23214,
+      "name": {
+        "full": "Marie",
+        "native": "まりあ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23214.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23365,
+      "name": {
+        "full": "Bogart",
+        "native": "ボガード",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23365.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23366,
+      "name": {
+        "full": "Brandnew",
+        "native": "ブランニュー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23366-R5hkDcwEMDGO.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23367,
+      "name": {
+        "full": "Fullbody",
+        "native": "フルボディ",
+        "alternative": [
+          "Ryoutekken (両鉄拳)",
+          "Double Ironfist",
+          "Ironfist"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23367-blRJuyuAy43E.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23368,
+      "name": {
+        "full": "Gyoru",
+        "native": "ギョロ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23368.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23369,
+      "name": {
+        "full": "Hanger",
+        "native": "ハンガー",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23369.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23370,
+      "name": {
+        "full": "John Giant",
+        "native": "ジョン・ジャイアント",
+        "alternative": [
+          "中将",
+          "Vice-Admiral"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23370.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23371,
+      "name": {
+        "full": "Lines",
+        "native": "ラインズ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23371.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23372,
+      "name": {
+        "full": "Ripper",
+        "native": "リッパー",
+        "alternative": [
+          "Commander"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23372.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23373,
+      "name": {
+        "full": "Rokkaku",
+        "native": "ロッカク",
+        "alternative": [
+          "Lieutenant Junior Grade"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23373.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23527,
+      "name": {
+        "full": "Shine",
+        "native": "シャイン",
+        "alternative": [
+          "Gunsou (軍曹)",
+          "Petty Officer"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23527.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23528,
+      "name": {
+        "full": "Kohza",
+        "native": "コーザ",
+        "alternative": [
+          "Leader"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23528.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23529,
+      "name": {
+        "full": "Toto",
+        "native": "トト",
+        "alternative": [
+          "Tu-Tu",
+          "Toh-Toh"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23529-908wxZQq7o2L.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23530,
+      "name": {
+        "full": "Terracotta",
+        "native": "テラコッタ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23530.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23531,
+      "name": {
+        "full": "Hou",
+        "native": "ホウ",
+        "alternative": [
+          "Dr. Hou"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23531-or2JCXoNamLE.png"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23532,
+      "name": {
+        "full": "Potsun",
+        "native": "ポツーン",
+        "alternative": [
+          "Doctor"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23532.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23533,
+      "name": {
+        "full": "Agotogi",
+        "native": "アゴトギ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23533.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23534,
+      "name": {
+        "full": "Farafra",
+        "native": "ファラフラ",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23534.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23535,
+      "name": {
+        "full": "Eric",
+        "native": "エリック",
+        "alternative": [
+          "Erik"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23535-jwoyPuOyezJo.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23536,
+      "name": {
+        "full": "Lucas Thalassa",
+        "native": "タラッサ・ルーカス",
+        "alternative": []
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23536.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23537,
+      "name": {
+        "full": "Titi Nefertari",
+        "native": "ネフェルタリ・ティティ",
+        "alternative": [
+          "Queen"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23537.jpg"
+      }
+    }
+  },
+  {
+    "node": {
+      "id": 23677,
+      "name": {
+        "full": "Shiki",
+        "native": "シキ",
+        "alternative": [
+          "Kinjishi",
+          "Gold Lion",
+          "Flying Pirate",
+          "Shiki the Golden Lion"
+        ]
+      },
+      "image": {
+        "large": "https://s4.anilist.co/file/anilistcdn/character/large/23677.jpg"
+      }
+    }
+  }
+]
